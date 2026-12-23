@@ -5,12 +5,12 @@ on:
     branches: [main]
     paths:
       - 'backend/**'
-      - 'infra/**'
+      - 'infrastructure/**'
       - '.github/workflows/backend.yml'
   pull_request:
     paths:
       - 'backend/**'
-      - 'infra/**'
+      - 'infrastructure/**'
       - '.github/workflows/backend.yml'
 
 jobs:
